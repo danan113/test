@@ -1,2 +1,3 @@
 # test
-test
+
+A small repository for testing.
